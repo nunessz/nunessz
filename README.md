@@ -5,8 +5,6 @@ Sou apaixonado por tecnologia e programação, com foco em desenvolvimento web.
 Gosto de transformar ideias em projetos reais e funcionais, buscando sempre aprimorar minhas habilidades e aprender novas ferramentas.
 Meu objetivo é evoluir constantemente na área e construir uma carreira sólida como **desenvolvedor full stack**, participando de grandes projetos e contribuindo com a comunidade.
 
----
-
 ## 📫 Contato
 
 📧 **danilonf2006@gmail.com**  
