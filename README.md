@@ -7,8 +7,6 @@ Meu objetivo é evoluir constantemente na área e construir uma carreira sólida
 
 ---
 
----
-
 ## 📫 Contato
 
 📧 **danilonf2006@gmail.com**  
